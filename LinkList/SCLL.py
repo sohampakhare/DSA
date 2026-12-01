@@ -46,7 +46,7 @@ class SLL:
             while temp.next!=self.head:
                 temp=temp.next
             self.head=self.head.next
-            temp.next=self.head
+            temp.next=self.head00
         else:
             while(temp.data!=val and temp):
                 prev=temp

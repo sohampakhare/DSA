@@ -36,6 +36,26 @@ class SLL:
             temp.next=new_node
 
 
+    def delete(self,val):
+        temp=self.head
+        prev=None
+        if temp.data==val:
+            while temp.next!=self.head:
+                temp=temp.next
+            self.head=self.head.next
+            temp.next=self.head
+
+        else:
+            while temp.data!=val and temp:
+                prev=temp
+                temp=temp.next
+                if temp==self.head:
+                    print("therrr no value to delete")
+                    return
+            prev.next=temp.next
+            temp=None
+
+
 
     def print(self):
         if self.head is None:
@@ -48,6 +68,7 @@ class SLL:
                 print(temp.data,end=" ")
                 temp=temp.next
                 if temp==self.head:
+                    print()
                     break
 
 
@@ -57,5 +78,8 @@ s1.append(Node(40))
 s1.append(Node(20))
 s1.append(Node(10))
 s1.insert(Node(88),3)
+s1.print()
+s1.delete(88)
+#s1.delete(55)
 
 s1.print()
