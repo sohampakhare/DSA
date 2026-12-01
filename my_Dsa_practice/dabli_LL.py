@@ -78,16 +78,28 @@ class SLL:
             temp=None
             print("value is deleted :-",val)
 
+    def valoccur(self,val):
+        temp=self.head
+        c=0
+        while temp:
+            if temp.data==val:
+                c+=1
+            temp=temp.next
+        print(f" \n{val} occurs in {c}timrs")
+
 
 s1=SLL()
 
+s1.append(Node(10))
 s1.append(Node(40))
 s1.append(Node(20))
 s1.append(Node(10))
-s1.print()
 s1.insert(Node(88),5)
+s1.append(Node(10))
+s1.append(Node(10))
 s1.insert(Node(11),1)
 s1.delete(20)
 s1.print()
+s1.valoccur(10)
 s1.printrev()
         
