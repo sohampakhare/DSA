@@ -15,8 +15,19 @@ class SLL:
                 temp=temp.next
             temp.next=new_node
 
-    def insert(self,new_node):
-        pass
+    def insert(self,new_node,pos):
+        if pos==1:
+            new_node.next=self.head
+            self.head=new_node
+        else:
+            p=1
+            temp=self.head
+            while p!=pos-1:
+                temp=temp.next
+                p+=1
+            new_node.next=temp.next
+            temp.next=new_node
+        
 
     def print(self):
         if self.head is None:
@@ -29,9 +40,13 @@ class SLL:
             print(temp.data,end=" ")
             temp=temp.next
 
+    
+
 s1=SLL()
 s1.append(Node(40))
 s1.append(Node(20))
 s1.append(Node(10))
+s1.insert(Node(5),2)
+s1.insert(Node(80),4)
         
 s1.print()
