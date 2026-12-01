@@ -56,6 +56,7 @@ class SLL:
                 temp.next.prev=temp.prev
             temp=None
             print("value is deleted :-",val)
+            
 
 
 #w.a.f to print node values of DLL in reverse order 
