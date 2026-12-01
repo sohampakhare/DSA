@@ -67,7 +67,15 @@ class SLL:
         self.head=prev
             
 
-
+    def find_mid(self):#finsd delete and delete
+        temp=temp1=self.head
+        while temp1 and temp1.next:
+            prev=temp
+            temp=temp.next
+            temp1=temp.next.next
+        print("middle Node ",temp.data)
+        prev.next=temp.next
+        temp=None
 s1=SLL()
 s1.append(Node(40))
 s1.append(Node(20))
