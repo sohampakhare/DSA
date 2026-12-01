@@ -17,6 +17,26 @@ class SLL:
             temp.next=new_node
             new_node.next=self.head
 
+    def insert(self,new_node,pos):
+        if pos==1:
+            temp=self.head
+            while temp.next!= self.head:#finding last node for add last node.next= self .head
+                temp=temp.next
+            new_node.next=self.head
+            self.head=new_node
+            temp.next=self.head
+        else:
+            p=0
+            temp=self.head
+            while p!=pos-2 and temp.next!=self.head:
+                temp=temp.next
+                p+=1
+
+            new_node.next=temp.next
+            temp.next=new_node
+
+
+
     def print(self):
         if self.head is None:
             print("tjere is no node to print")
@@ -29,12 +49,13 @@ class SLL:
                 temp=temp.next
                 if temp==self.head:
                     break
-                
+
 
 
 s1=SLL()
 s1.append(Node(40))
 s1.append(Node(20))
 s1.append(Node(10))
+s1.insert(Node(88),3)
 
 s1.print()
