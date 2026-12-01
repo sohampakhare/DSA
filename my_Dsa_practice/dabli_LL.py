@@ -42,12 +42,34 @@ class SLL:
                 print(temp.data,end=" ")
                 temp=temp.prev
 
+    def insert(self,new_node,pos):
+        temp=self.head
+        if pos==1:
+            new_node.next=self.head
+            self.head.prev=new_node
+            self.head=new_node
+            return
+        else:
+            p=1
+            while(p!=pos-1 and temp.next):
+                temp=temp.next
+                p+=1
+            if temp.next:#for last position
+
+                temp.next.prev=new_node
+            new_node.prev=temp
+            new_node.next=temp.next
+            temp.next=new_node
+
 
 s1=SLL()
 
 s1.append(Node(40))
 s1.append(Node(20))
 s1.append(Node(10))
+s1.print()
+s1.insert(Node(88),5)
+s1.insert(Node(11),1)
 s1.print()
 s1.printrev()
         
