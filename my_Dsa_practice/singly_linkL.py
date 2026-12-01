@@ -76,6 +76,22 @@ class SLL:
         print("middle Node ",temp.data)
         prev.next=temp.next
         temp=None
+
+    def fl_del(self):
+
+        self.head=self.head.next
+        print("first nodde delete")
+        temp=self.head
+        while temp.next:
+            prev=temp
+            temp=temp.next
+
+        prev.next=None
+        temp=None
+        print("Last nodde delete")
+
+
+        
 s1=SLL()
 s1.append(Node(40))
 s1.append(Node(20))
