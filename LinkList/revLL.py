@@ -43,6 +43,7 @@ class SLL:
 
 #deleting the Linl list
 
+
     def delete(self,val):
         temp=self.head
         prev=None

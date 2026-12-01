@@ -55,7 +55,16 @@ class SLL:
             prev.next=temp.next
             temp=None
             
-
+# reverse the Link List
+    def rev(self):
+        curr=self.head
+        prev=None
+        while(curr):
+            nextnode=curr.next
+            curr.next=prev
+            prev=curr
+            curr=nextnode
+        self.head=prev
             
 
 
@@ -70,3 +79,5 @@ s1.print()
 s1.delete(20)
 s1.print()
 s1.delete(55)
+s1.rev()
+s1.print()
