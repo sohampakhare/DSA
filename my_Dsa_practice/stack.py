@@ -10,6 +10,16 @@ class Stack:
     def isempty(self):
         return self.top is None
 
+    def push(self,new_node):
+        if self.top ==None:
+            self.top=new_node
+            return
+        new_node.next=self.top
+        self.top=new_node
+
+
+    
+
 
 
 
