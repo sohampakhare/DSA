@@ -18,6 +18,7 @@ class Stack:
         self.top=new_node
 
     def pop(self):
+        
         self.top=self.top.next
 
 
@@ -38,6 +39,17 @@ class Stack:
             s1.push(Node(temp.data))
             temp=temp.next
         s1.print()
+
+    def reverseString(self,string): 
+        temp=Stack() 
+ 
+        for x in string: 
+            temp.push(Node(x)) 
+ 
+        print("Reverse strin" ,end=" ")    
+        while not temp.isempty():             
+            print(temp.pop(),end=" ")         
+
        
 
 
@@ -59,3 +71,4 @@ st.print()
 st.pop()
 st.print()
 st.rev()
+st.reverseString("soham")
