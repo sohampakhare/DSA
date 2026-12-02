@@ -5,10 +5,10 @@ class Node:
 
 class Stack:
     def __init__(self):
-        self.top is None
+        self.top =None
 
     def isempty(self):
-        return self.top is None
+       return self.top is None
 
     def push(self,new_node):
         if self.top ==None:
@@ -18,9 +18,28 @@ class Stack:
         self.top=new_node
 
 
+    def print(self):
+        temp=self.top
+        if self.top ==None:
+            print("no data for print")
+            return
+        while temp:
+            print(temp.data,end=" ")
+            temp=temp.next
+        
+
+
     
 
 
 
 
-s1=Stack()
+st=Stack()
+
+st.push(Node(10))
+st.push(Node(20))
+st.push(Node(30))
+st.push(Node(41))
+st.push(Node(50))
+st.push(Node(10))
+st.print()
