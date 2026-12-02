@@ -101,7 +101,7 @@ class BST:
         if rt is None:
             return
         else:
-            self.counetnotleafnod(rt.left)
+            self.counetnotleafnod(rt.right)
             if rt.left is not None or rt.right is not None:
                 self.bnt+=1
           
