@@ -17,16 +17,28 @@ class Stack:
         new_node.next=self.top
         self.top=new_node
 
+    def pop(self):
+        self.top=self.top.next
+
 
     def print(self):
         temp=self.top
         if self.top ==None:
-            print("no data for print")
+            print("\nno data for print")
             return
+        print(" \nprint element")
         while temp:
             print(temp.data,end=" ")
             temp=temp.next
-        
+
+
+    def rev(self):
+        temp=self.top
+        while temp:
+            s1.push(Node(temp.data))
+            temp=temp.next
+        s1.print()
+       
 
 
     
@@ -35,6 +47,7 @@ class Stack:
 
 
 st=Stack()
+s1=Stack()
 
 st.push(Node(10))
 st.push(Node(20))
@@ -43,3 +56,6 @@ st.push(Node(41))
 st.push(Node(50))
 st.push(Node(10))
 st.print()
+st.pop()
+st.print()
+st.rev()
