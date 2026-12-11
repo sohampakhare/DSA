@@ -44,6 +44,25 @@ class BST:
             self.inorder(rt.right)
 
 
+    def preorder(self,rt):
+        if rt is None:
+            return
+        else:
+            print(rt.data,end=" ")
+            self.preorder(rt.left)
+          
+            self.preorder(rt.right)
+       
+    def postorder(self,rt):
+        if rt is None:
+            return
+        else:
+            
+            self.preorder(rt.left)
+            self.preorder(rt.right)
+            print(rt.data,end=" ")
+
+
 b1=BST()
 b1.insert(Node(100))
 b1.insert(Node(10))             
