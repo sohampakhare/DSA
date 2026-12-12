@@ -62,6 +62,16 @@ class BST:
             self.preorder(rt.right)
             print(rt.data,end=" ")
 
+    def findminmax(self):
+        temp=self.root
+        while temp.left:
+            temp=temp.left
+        print("\nminval : ",temp.data)
+        temp=self.root
+        while temp.right:
+             temp=temp.right
+        print("\nmax : ",temp.data)
+
 
 b1=BST()
 b1.insert(Node(100))
