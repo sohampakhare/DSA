@@ -75,7 +75,7 @@ class BST:
 
 
     def search(self,key):
-        
+
         temp=self.root
         while temp:
             if temp.data==key:
@@ -85,6 +85,18 @@ class BST:
             else:
                 temp=temp.right
         return False
+
+
+#count only leaf node 
+    def counetleafnod(self,rt):
+        if rt is None:
+            return
+        else:
+            self.counetleafnod(rt.left)
+            if rt.left is None and rt.right is None:
+                self.cnt+=1
+          
+            self.counetleafnod(rt.right)
 
 
 b1=BST()
