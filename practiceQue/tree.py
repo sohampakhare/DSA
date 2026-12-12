@@ -73,6 +73,20 @@ class BST:
         print("\nmax : ",temp.data)
 
 
+
+    def search(self,key):
+        
+        temp=self.root
+        while temp:
+            if temp.data==key:
+                return True
+            elif key<temp.data:
+                temp=temp.left
+            else:
+                temp=temp.right
+        return False
+
+
 b1=BST()
 b1.insert(Node(100))
 b1.insert(Node(10))             
