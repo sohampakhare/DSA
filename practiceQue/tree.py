@@ -98,6 +98,17 @@ class BST:
           
             self.counetleafnod(rt.right)
 
+#count only noty leaf node 
+    def counetnotleafnod(self,rt):
+        if rt is None:
+            return
+        else:
+            self.counetnotleafnod(rt.right)
+            if rt.left is not None or rt.right is not None:
+                self.bnt+=1
+          
+            self.counetnotleafnod(rt.right)
+
 
 b1=BST()
 b1.insert(Node(100))
